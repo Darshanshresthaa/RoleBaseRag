@@ -1,0 +1,13 @@
+id,filename,path,access_level,authorized_roles,doc_id,department
+01,Company_Profile.pdf,knowledge_base/public/Company_Profile.pdf,PUBLIC,"Admin|Member|Receptionist|Facilities|Finance",NWS-PUB-01,Executive Office and Operations
+02,Membership_Plans.pdf,knowledge_base/public/Membership_Plans.pdf,PUBLIC,"Admin|Member|Receptionist|Facilities|Finance",NWS-PUB-02,Business Development
+03,Facilities_Guide.pdf,knowledge_base/public/Facilities_Guide.pdf,PUBLIC,"Admin|Member|Receptionist|Facilities|Finance",NWS-PUB-03,Facilities and IT
+04,Workspace_Rules.pdf,knowledge_base/public/Workspace_Rules.pdf,PUBLIC,"Admin|Member|Receptionist|Facilities|Finance",NWS-PUB-04,Operations
+05,Booking_Policy.pdf,knowledge_base/public/Booking_Policy.pdf,PUBLIC,"Admin|Member|Receptionist|Facilities|Finance",NWS-PUB-05,Reception and Member Services
+06,Reception_Operations.pdf,knowledge_base/receptionist/Reception_Operations.pdf,RECEPTIONIST,"Admin|Receptionist",NWS-REC-06,Reception and Member Services
+07,Member_Registration.pdf,knowledge_base/receptionist/Member_Registration.pdf,RECEPTIONIST,"Admin|Receptionist",NWS-REC-07,Reception and Member Services
+08,Maintenance_Guidelines.pdf,knowledge_base/facilities/Maintenance_Guidelines.pdf,FACILITIES,"Admin|Facilities",NWS-FAC-08,Facilities and IT
+09,Safety_Procedures.pdf,knowledge_base/facilities/Safety_Procedures.pdf,FACILITIES,"Admin|Facilities",NWS-FAC-09,Facilities and IT
+10,Financial_Policies.pdf,knowledge_base/finance/Financial_Policies.pdf,FINANCE,"Admin|Finance",NWS-FIN-10,Finance and Accounts
+11,Member_Payment_Records.xlsx,knowledge_base/finance/Member_Payment_Records.xlsx,FINANCE,"Admin|Finance",NWS-FIN-11,Finance and Accounts
+12,Internal_Management_Report.pdf,knowledge_base/admin/Internal_Management_Report.pdf,ADMIN,"Admin",NWS-ADM-12,Executive Office and Operations

@@ -1,0 +1,160 @@
+[
+  {
+    "id": "01",
+    "filename": "Company_Profile.pdf",
+    "path": "knowledge_base/public/Company_Profile.pdf",
+    "access_level": "PUBLIC",
+    "authorized_roles": [
+      "Admin",
+      "Member",
+      "Receptionist",
+      "Facilities",
+      "Finance"
+    ],
+    "doc_id": "NWS-PUB-01",
+    "department": "Executive Office and Operations"
+  },
+  {
+    "id": "02",
+    "filename": "Membership_Plans.pdf",
+    "path": "knowledge_base/public/Membership_Plans.pdf",
+    "access_level": "PUBLIC",
+    "authorized_roles": [
+      "Admin",
+      "Member",
+      "Receptionist",
+      "Facilities",
+      "Finance"
+    ],
+    "doc_id": "NWS-PUB-02",
+    "department": "Business Development"
+  },
+  {
+    "id": "03",
+    "filename": "Facilities_Guide.pdf",
+    "path": "knowledge_base/public/Facilities_Guide.pdf",
+    "access_level": "PUBLIC",
+    "authorized_roles": [
+      "Admin",
+      "Member",
+      "Receptionist",
+      "Facilities",
+      "Finance"
+    ],
+    "doc_id": "NWS-PUB-03",
+    "department": "Facilities and IT"
+  },
+  {
+    "id": "04",
+    "filename": "Workspace_Rules.pdf",
+    "path": "knowledge_base/public/Workspace_Rules.pdf",
+    "access_level": "PUBLIC",
+    "authorized_roles": [
+      "Admin",
+      "Member",
+      "Receptionist",
+      "Facilities",
+      "Finance"
+    ],
+    "doc_id": "NWS-PUB-04",
+    "department": "Operations"
+  },
+  {
+    "id": "05",
+    "filename": "Booking_Policy.pdf",
+    "path": "knowledge_base/public/Booking_Policy.pdf",
+    "access_level": "PUBLIC",
+    "authorized_roles": [
+      "Admin",
+      "Member",
+      "Receptionist",
+      "Facilities",
+      "Finance"
+    ],
+    "doc_id": "NWS-PUB-05",
+    "department": "Reception and Member Services"
+  },
+  {
+    "id": "06",
+    "filename": "Reception_Operations.pdf",
+    "path": "knowledge_base/receptionist/Reception_Operations.pdf",
+    "access_level": "RECEPTIONIST",
+    "authorized_roles": [
+      "Admin",
+      "Receptionist"
+    ],
+    "doc_id": "NWS-REC-06",
+    "department": "Reception and Member Services"
+  },
+  {
+    "id": "07",
+    "filename": "Member_Registration.pdf",
+    "path": "knowledge_base/receptionist/Member_Registration.pdf",
+    "access_level": "RECEPTIONIST",
+    "authorized_roles": [
+      "Admin",
+      "Receptionist"
+    ],
+    "doc_id": "NWS-REC-07",
+    "department": "Reception and Member Services"
+  },
+  {
+    "id": "08",
+    "filename": "Maintenance_Guidelines.pdf",
+    "path": "knowledge_base/facilities/Maintenance_Guidelines.pdf",
+    "access_level": "FACILITIES",
+    "authorized_roles": [
+      "Admin",
+      "Facilities"
+    ],
+    "doc_id": "NWS-FAC-08",
+    "department": "Facilities and IT"
+  },
+  {
+    "id": "09",
+    "filename": "Safety_Procedures.pdf",
+    "path": "knowledge_base/facilities/Safety_Procedures.pdf",
+    "access_level": "FACILITIES",
+    "authorized_roles": [
+      "Admin",
+      "Facilities"
+    ],
+    "doc_id": "NWS-FAC-09",
+    "department": "Facilities and IT"
+  },
+  {
+    "id": "10",
+    "filename": "Financial_Policies.pdf",
+    "path": "knowledge_base/finance/Financial_Policies.pdf",
+    "access_level": "FINANCE",
+    "authorized_roles": [
+      "Admin",
+      "Finance"
+    ],
+    "doc_id": "NWS-FIN-10",
+    "department": "Finance and Accounts"
+  },
+  {
+    "id": "11",
+    "filename": "Member_Payment_Records.xlsx",
+    "path": "knowledge_base/finance/Member_Payment_Records.xlsx",
+    "access_level": "FINANCE",
+    "authorized_roles": [
+      "Admin",
+      "Finance"
+    ],
+    "doc_id": "NWS-FIN-11",
+    "department": "Finance and Accounts"
+  },
+  {
+    "id": "12",
+    "filename": "Internal_Management_Report.pdf",
+    "path": "knowledge_base/admin/Internal_Management_Report.pdf",
+    "access_level": "ADMIN",
+    "authorized_roles": [
+      "Admin"
+    ],
+    "doc_id": "NWS-ADM-12",
+    "department": "Executive Office and Operations"
+  }
+]
